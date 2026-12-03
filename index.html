@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>김윤경 전도사 · 꿈꾸는전도사</title>
+<meta name="description" content="구미 꿈이 있는 교회 김윤경 전도사 · 유튜브 꿈꾸는전도사 · 시집 『나 안아주기 연습』『평범한 하루가 주는 선물』">
+<meta name="theme-color" content="#3a2530">
+<meta property="og:type" content="website">
+<meta property="og:title" content="김윤경 전도사 · 꿈꾸는전도사">
+<meta property="og:description" content="꿈으로 말씀하시는 하나님의 마음을 나눕니다 · 시인">
+<meta property="og:url" content="https://gumivision.github.io/kimyunkyung/">
+<meta property="og:image" content="https://gumivision.github.io/kimyunkyung/images/profile.jpg">
+<meta property="og:image:width" content="360">
+<meta property="og:image:height" content="360">
+<link rel="apple-touch-icon" href="images/profile.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&display=swap">
+<style>
+/* 김규희 목사 명함과 짝을 이루는 디자인: 시집 표지의 밤색·분홍·청록을 가져옴 */
+:root{
+  --stone:#efe7e3;
+  --deep:#3a2530;      /* 첫 시집 표지의 밤색 */
+  --deep-2:#4d3340;
+  --rose:#d9718f;
+  --rose-2:#f4b6c6;
+  --teal:#5aa7a4;      /* 첫 시집 표지의 청록 */
+  --paper:#ffffff;
+  --soft:#faf4f2;
+  --ink:#2a1d23;
+  --muted:#7a6b70;
+  --line:#efe6e2;
+  --serif:"Noto Serif KR","Nanum Myeongjo",serif;
+  --sans:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--stone);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.65;letter-spacing:-.01em;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--rose);outline-offset:3px;border-radius:8px}
+
+.card{position:relative;max-width:440px;margin:0 auto;background:var(--paper);min-height:100vh;overflow:hidden}
+@media (min-width:520px){
+  body{padding:40px 0 60px;background:radial-gradient(60% 40% at 50% 0%,#f7efec 0%,transparent 70%),var(--stone)}
+  .dock{background:none}
+  .card{min-height:0;border-radius:28px;box-shadow:0 30px 80px -20px rgba(58,37,48,.35),0 2px 6px rgba(58,37,48,.06)}
+}
+
+/* ── 히어로 ── */
+.hero{position:relative;background:var(--deep);color:#fff}
+.hero-photo{position:relative;aspect-ratio:440/380;overflow:hidden}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 35%}
+.hero-photo::after{content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(58,37,48,0) 30%,rgba(58,37,48,.6) 64%,var(--deep) 100%)}
+.badge{position:absolute;top:calc(16px + env(safe-area-inset-top,0px));left:16px;z-index:2;display:inline-flex;align-items:center;gap:8px;
+  padding:7px 12px 7px 10px;border-radius:999px;background:rgba(58,37,48,.55);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
+  font-size:12.5px;font-weight:600;color:#fff;border:1px solid rgba(255,255,255,.15)}
+.badge i{width:7px;height:7px;border-radius:50%;background:#ff4e6a}
+.ident{position:relative;z-index:2;margin-top:-108px;padding:0 24px 24px}
+.role{font-size:13px;font-weight:600;letter-spacing:.06em;color:var(--rose-2)}
+.name{font-family:var(--serif);font-weight:700;font-size:44px;line-height:1.15;margin:6px 0 0;letter-spacing:.02em}
+.name span{font-size:22px;font-weight:500;margin-left:8px;color:rgba(255,255,255,.78);letter-spacing:0}
+.tagline{margin:12px 0 0;font-size:15px;line-height:1.6;color:rgba(255,255,255,.84)}
+.tagline b{color:#fff;font-weight:600}
+
+.actions{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;padding:0 20px 28px}
+.act{display:flex;flex-direction:column;align-items:center;gap:8px;font-size:12.5px;font-weight:500;color:rgba(255,255,255,.88);background:none;border:0;cursor:pointer;padding:0}
+.act .ic{width:54px;height:54px;border-radius:18px;display:grid;place-items:center;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);transition:background .2s,transform .2s}
+.act:hover .ic{background:rgba(217,113,143,.25);transform:translateY(-2px)}
+.act svg{width:23px;height:23px;stroke:var(--rose-2);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+
+/* ── 본문 ── */
+.body{position:relative;margin-top:-18px;background:var(--paper);border-radius:22px 22px 0 0;padding:30px 20px 120px}
+section+section{margin-top:38px}
+.h{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:0 0 14px}
+.h h2{margin:0;font-family:var(--serif);font-size:20px;font-weight:700;letter-spacing:-.01em}
+.h small{font-size:12px;font-weight:600;letter-spacing:.12em;color:var(--rose)}
+.lead{margin:0;font-size:15.5px;color:#4a3d42}
+.lead+.lead{margin-top:10px}
+.quote{margin:18px 0 0;padding:18px 20px;border-radius:16px;background:var(--soft);font-family:var(--serif);font-size:16px;line-height:1.7;position:relative}
+.quote::before{content:"“";position:absolute;top:-6px;left:14px;font-size:46px;color:var(--rose);font-family:var(--serif);line-height:1}
+.quote cite{display:block;margin-top:6px;font:500 12.5px var(--sans);color:var(--muted);font-style:normal}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+.tags span{font-size:12.5px;font-weight:600;padding:5px 11px;border-radius:999px;background:var(--soft);color:var(--deep-2);border:1px solid var(--line)}
+
+/* 연락처 (컴팩트) */
+.list{border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.item{display:flex;align-items:center;gap:12px;padding:11px 14px;background:var(--paper);transition:background .15s}
+.item+.item{border-top:1px solid var(--line)}
+button.item{width:100%;border:0;text-align:left;cursor:pointer}
+button.item:hover{background:var(--soft)}
+.ic{flex:0 0 36px;width:36px;height:36px;border-radius:11px;display:grid;place-items:center;background:var(--deep)}
+.ic svg{width:18px;height:18px;stroke:var(--rose-2);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ic.yt{background:#ff0033}.ic.yt svg{stroke:none;fill:#fff}
+.ic.tl{background:var(--teal)}.ic.tl svg{stroke:#fff}
+.ic.rs{background:var(--rose)}.ic.rs svg{stroke:#fff}
+.item .t{flex:1;min-width:0;line-height:1.35}
+.item .t b{display:block;font-size:15px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.item .t span{display:block;font-size:12px;color:var(--muted)}
+.item .go{flex:0 0 auto;font-size:12px;font-weight:600;color:var(--ink);padding:5px 12px;border:1px solid var(--line);border-radius:999px;background:var(--paper)}
+.sns{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:8px}
+.sns a{display:flex;flex-direction:column;align-items:center;gap:6px;padding:12px 2px 10px;border:1px solid var(--line);border-radius:16px;font-size:12px;font-weight:600;color:var(--ink);text-align:center;line-height:1.3;transition:background .15s,transform .15s}
+.sns a:hover{background:var(--soft)}
+.sns a:active{transform:scale(.97)}
+
+/* 시집 */
+.books{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.bk{display:block;border-radius:16px;overflow:hidden;background:var(--soft);border:1px solid var(--line)}
+.bk img{width:100%;aspect-ratio:2/3;object-fit:cover}
+.bk .in{padding:10px 12px 13px}
+.bk .no{font-size:11px;font-weight:700;letter-spacing:.06em;color:var(--rose)}
+.bk h3{margin:2px 0 2px;font-family:var(--serif);font-size:15.5px;line-height:1.4}
+.bk .meta{font-size:12px;color:var(--muted);line-height:1.45}
+.bk .buy{display:block;margin-top:9px;height:36px;line-height:36px;text-align:center;border-radius:10px;font-size:13px;font-weight:700;background:var(--deep);color:#fff}
+.bk .buy.alt{background:var(--rose)}
+.bookline{margin:14px 0 0;font-size:14.5px;color:#4a3d42;line-height:1.7}
+
+/* 영상 캐러셀 */
+.rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:20px;margin:0 -20px;padding:2px 20px 8px;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.vid{flex:0 0 78%;scroll-snap-align:start;min-width:0}
+.vid .th{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:16/9;background:#e9dfdc}
+.vid .th img{width:100%;height:100%;object-fit:cover}
+.vid .th::after{content:"";position:absolute;right:10px;bottom:10px;width:34px;height:34px;border-radius:50%;
+  background:rgba(0,0,0,.55) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='white' d='M9 7v10l8-5z'/%3E%3C/svg%3E") center/18px no-repeat}
+.vid b{display:block;margin-top:10px;font-size:15px;font-weight:600;line-height:1.45}
+.vid span{font-size:12.5px;color:var(--muted)}
+.rail-nav{display:flex;gap:6px}
+.rail-nav button{width:30px;height:30px;border-radius:50%;border:1px solid var(--line);background:var(--paper);cursor:pointer;display:grid;place-items:center}
+.rail-nav svg{width:14px;height:14px;stroke:var(--ink);fill:none;stroke-width:2.2}
+.more{display:flex;align-items:center;justify-content:center;gap:6px;margin-top:12px;height:44px;border-radius:12px;border:1px solid var(--line);font-size:14px;font-weight:600}
+
+/* 교회 */
+.church{padding:16px 18px;border-radius:18px;background:var(--soft)}
+.church b{display:block;font-size:15.5px}
+.church span{display:block;font-size:13px;color:var(--muted)}
+.church .btns{display:flex;gap:8px;margin-top:14px}
+.pill{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:6px;height:42px;border-radius:12px;font-size:14px;font-weight:600;border:1px solid var(--line);background:var(--paper);cursor:pointer}
+.pill.dark{background:var(--deep);color:#fff;border-color:var(--deep)}
+
+/* QR */
+.qr{display:flex;gap:18px;align-items:center;padding:18px;border-radius:20px;background:var(--soft)}
+#qrcode{flex:0 0 112px;width:112px;height:112px;padding:8px;background:#fff;border-radius:12px}
+#qrcode img,#qrcode canvas{width:96px!important;height:96px!important}
+.qr p{margin:0;font-size:14px;color:#4a3d42}
+.qr p b{display:block;font-size:15.5px;color:var(--ink);margin-bottom:4px}
+
+footer{margin-top:40px;text-align:center;font-size:12px;color:#a8999e}
+
+/* 하단 고정 바 */
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:30;padding:12px max(16px,env(safe-area-inset-right,0px)) calc(12px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));
+  background:linear-gradient(180deg,rgba(255,255,255,0),rgba(255,255,255,.92) 30%,#fff)}
+.dock .row{max-width:400px;margin:0 auto;display:flex;gap:10px}
+.dock a,.dock button{flex:1;height:52px;border-radius:16px;display:flex;align-items:center;justify-content:center;gap:8px;font-size:15.5px;font-weight:700;border:0;cursor:pointer}
+.dock .save{background:var(--deep);color:#fff;flex:1.4;box-shadow:0 8px 20px -8px rgba(58,37,48,.6)}
+.dock .share{background:#f4ece9;color:var(--ink)}
+.dock svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.dock .save svg{stroke:var(--rose-2)}
+
+.toast{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom,0px));transform:translate(-50%,10px);opacity:0;z-index:40;
+  background:var(--deep);color:#fff;padding:10px 18px;border-radius:999px;font-size:14px;transition:.25s;pointer-events:none;white-space:nowrap}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:360px){.name{font-size:38px}.act .ic{width:48px;height:48px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<div class="card">
+  <header class="hero">
+    <div class="hero-photo">
+      <img src="images/hero.jpg" alt="김윤경 시집 『나 안아주기 연습』과 『평범한 하루가 주는 선물』" fetchpriority="high">
+    </div>
+    <a class="badge" href="https://www.youtube.com/@꿈꾸는전도사" target="_blank" rel="noopener"><i></i>유튜브 · 꿈꾸는전도사</a>
+    <div class="ident">
+      <div class="role">구미 꿈이 있는 교회 · 전도사 · 시인</div>
+      <h1 class="name">김윤경<span>전도사</span></h1>
+      <p class="tagline">꿈으로 말씀하시는 하나님의 마음을 나누며,<br>시집 <b>『나 안아주기 연습』</b> <b>『평범한 하루가 주는 선물』</b>을 썼습니다.</p>
+    </div>
+    <nav class="actions" aria-label="바로 연결">
+      <a class="act" href="tel:01022788610"><span class="ic"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span>전화</a>
+      <a class="act" href="sms:01022788610"><span class="ic"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/></svg></span>문자</a>
+      <a class="act" href="https://www.youtube.com/@꿈꾸는전도사" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="m10 9.5 4.5 2.5-4.5 2.5z"/></svg></span>유튜브</a>
+      <a class="act" href="#books"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 21H20"/></svg></span>시집</a>
+    </nav>
+  </header>
+
+  <main class="body">
+    <section aria-labelledby="h-about">
+      <div class="h"><h2 id="h-about">인사드립니다</h2><small>ABOUT</small></div>
+      <p class="lead">구미 꿈이 있는 교회(통합측 장로교회)에서 사역하는 전도사입니다. 어릴 때부터 하나님께서 꿈을 통해 많은 것을 보여 주시고 인도해 주셨습니다.</p>
+      <p class="lead">그 은혜를 나누려고 유튜브 ‘꿈꾸는전도사’를 시작했습니다. 제가 받은 꿈 이야기와 함께, 여러분이 꾸신 꿈도 말씀 안에서 따뜻하고 조심스럽게 함께 풀어 갑니다.</p>
+      <blockquote class="quote">말세에 내가 내 영을 모든 육체에 부어 주리니 … 너희의 늙은이들은 꿈을 꾸리라<cite>사도행전 2:17</cite></blockquote>
+      <div class="tags"><span>기독교 꿈 해석</span><span>구독자 꿈 사연</span><span>시인</span><span>영상 편집</span></div>
+    </section>
+
+    <section aria-labelledby="h-contact">
+      <div class="h"><h2 id="h-contact">연락처</h2><small>CONTACT</small></div>
+      <div class="list">
+        <div class="item">
+          <span class="ic"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span>
+          <a class="t" href="tel:01022788610"><b>010-2278-8610</b><span>휴대전화 · 눌러서 전화</span></a>
+          <a class="go" href="sms:01022788610">문자</a></div>
+        <button class="item" type="button" data-copy="lovekyk79@naver.com" data-msg="이메일 주소를 복사했습니다">
+          <span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg></span>
+          <span class="t"><b>lovekyk79@naver.com</b><span>이메일 · 꿈 사연도 보내 주세요</span></span>
+          <span class="go">복사</span></button>
+      </div>
+      <nav class="sns" aria-label="채널과 링크">
+        <a href="https://www.youtube.com/@꿈꾸는전도사" target="_blank" rel="noopener">
+          <span class="ic yt"><svg viewBox="0 0 24 24"><path d="M9.5 8v8l6.5-4z"/></svg></span>유튜브</a>
+        <a href="https://m.yes24.com/Goods/Detail/126596723" target="_blank" rel="noopener">
+          <span class="ic rs"><svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 21H20"/></svg></span>시집 구매</a>
+        <a href="https://gumivision.github.io/gumidreamchurch/" target="_blank" rel="noopener">
+          <span class="ic"><svg viewBox="0 0 24 24"><path d="M12 3v5M9.5 5.5h5"/><path d="M5 21V12l7-4 7 4v9"/><path d="M10 21v-4h4v4"/></svg></span>교회</a>
+        <a href="https://gumivision.github.io/kimgyuhee/" target="_blank" rel="noopener">
+          <span class="ic tl"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="9" cy="11" r="2.2"/><path d="M5.8 16.5a3.5 3.5 0 0 1 6.4 0M14.5 10h4M14.5 13.5h3"/></svg></span>목사님 명함</a>
+      </nav>
+    </section>
+
+    <section id="books" aria-labelledby="h-book">
+      <div class="h"><h2 id="h-book">시집</h2><small>POEMS</small></div>
+      <div class="books">
+        <div class="bk">
+          <img src="images/book1.jpg" alt="『나 안아주기 연습』 표지. 밤색 바탕에 분홍 꽃과 눈을 감고 미소 짓는 여인" loading="lazy">
+          <div class="in"><div class="no">첫 번째 시집</div><h3>나 안아주기 연습</h3><div class="meta">행복한북창고 · 2024</div>
+            <a class="buy" href="https://m.yes24.com/Goods/Detail/126596723" target="_blank" rel="noopener">예스24에서 구매</a></div>
+        </div>
+        <div class="bk">
+          <img src="images/book2.jpg" alt="『평범한 하루가 주는 선물』 표지. 꽃병과 찻잔 너머로 바다가 보이는 수채화" loading="lazy">
+          <div class="in"><div class="no">두 번째 시집</div><h3>평범한 하루가 주는 선물</h3><div class="meta">마음이 무너질 때 다시 일어서는 용기</div>
+            <!-- 온라인 서점 주소가 생기면 href 를 바꾸세요 -->
+            <a class="buy alt" href="sms:01022788610?body=%E3%80%8E%ED%8F%89%EB%B2%94%ED%95%9C%20%ED%95%98%EB%A3%A8%EA%B0%80%20%EC%A3%BC%EB%8A%94%20%EC%84%A0%EB%AC%BC%E3%80%8F%20%EC%8B%9C%EC%A7%91%20%EA%B5%AC%EB%A7%A4%20%EB%AC%B8%EC%9D%98%EB%93%9C%EB%A6%BD%EB%8B%88%EB%8B%A4.%20%28%EC%84%B1%ED%95%A8/%EA%B6%8C%EC%88%98/%EB%B0%9B%EC%9C%BC%EC%8B%A4%20%EC%A3%BC%EC%86%8C%29">구매 문의</a></div>
+        </div>
+      </div>
+      <p class="bookline">일상의 생각을 시처럼 기록합니다. 지친 하루 끝에 나를 안아 주고, 평범한 하루 속에 숨은 하나님의 선물을 발견하는 시들입니다.</p>
+    </section>
+
+    <section aria-labelledby="h-video">
+      <div class="h"><h2 id="h-video">꿈 이야기</h2>
+        <div class="rail-nav"><button type="button" id="prev" aria-label="이전 영상"><svg viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg></button><button type="button" id="next" aria-label="다음 영상"><svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button></div>
+      </div>
+      <div class="rail" id="rail" tabindex="0" aria-label="꿈꾸는전도사 영상">
+        <a class="vid" href="https://www.youtube.com/watch?v=IgsuU4sBcb0" target="_blank" rel="noopener">
+          <div class="th"><img src="https://i.ytimg.com/vi/IgsuU4sBcb0/hqdefault.jpg" alt="" loading="lazy"></div>
+          <b>하나님은 왜 꿈으로 말씀하실까?</b><span>성경 속 꿈 이야기</span></a>
+        <a class="vid" href="https://www.youtube.com/watch?v=nb4_AKBGhWk" target="_blank" rel="noopener">
+          <div class="th"><img src="https://i.ytimg.com/vi/nb4_AKBGhWk/hqdefault.jpg" alt="" loading="lazy"></div>
+          <b>예언적 꿈과 일반 꿈 구별하는 방법</b><span>영적 분별</span></a>
+        <a class="vid" href="https://www.youtube.com/watch?v=XlR8CUIDr8E" target="_blank" rel="noopener">
+          <div class="th"><img src="https://i.ytimg.com/vi/XlR8CUIDr8E/hqdefault.jpg" alt="" loading="lazy"></div>
+          <b>머리카락 빠지는 꿈</b><span>성경적 꿈 해석</span></a>
+        <a class="vid" href="https://www.youtube.com/watch?v=-G3BTB4laFQ" target="_blank" rel="noopener">
+          <div class="th"><img src="https://i.ytimg.com/vi/-G3BTB4laFQ/hqdefault.jpg" alt="" loading="lazy"></div>
+          <b>물난리가 난 집과 천장에서 새는 물 꿈</b><span>구독자 꿈 사연</span></a>
+      </div>
+      <a class="more" href="https://www.youtube.com/@꿈꾸는전도사/videos" target="_blank" rel="noopener">영상 전체 보기 ›</a>
+    </section>
+
+    <section aria-labelledby="h-church">
+      <div class="h"><h2 id="h-church">섬기는 교회</h2><small>CHURCH</small></div>
+      <div class="church">
+        <b>구미 꿈이 있는 교회</b>
+        <span>경북 구미시 금오대로12길 25, 2층 · 주일예배 11:00</span>
+        <div class="btns">
+          <a class="pill dark" href="https://map.naver.com/v5/search/%EA%B2%BD%EC%83%81%EB%B6%81%EB%8F%84%20%EA%B5%AC%EB%AF%B8%EC%8B%9C%20%EA%B8%88%EC%98%A4%EB%8C%80%EB%A1%9C12%EA%B8%B8%2025" target="_blank" rel="noopener">네이버 지도</a>
+          <a class="pill" href="https://gumivision.github.io/gumidreamchurch/" target="_blank" rel="noopener">교회 홈페이지</a>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="h-qr">
+      <div class="h"><h2 id="h-qr">명함 QR</h2><small>SHARE</small></div>
+      <div class="qr">
+        <div id="qrcode" role="img" aria-label="이 명함 주소로 연결되는 QR 코드"></div>
+        <p><b>휴대폰 카메라로 찍어 보세요</b>만난 분께 이 화면을 보여 주면 바로 명함이 열립니다.</p>
+      </div>
+    </section>
+
+    <footer>© 2026 김윤경 · 꿈꾸는전도사</footer>
+  </main>
+</div>
+
+<div class="dock">
+  <div class="row">
+    <a class="save" href="kimyunkyung.vcf" download="김윤경전도사.vcf"><svg viewBox="0 0 24 24"><circle cx="10" cy="8" r="3.5"/><path d="M3.5 19a6.5 6.5 0 0 1 13 0"/><path d="M19 8v6M16 11h6"/></svg>연락처 저장</a>
+    <button class="share" type="button" id="share"><svg viewBox="0 0 24 24"><path d="M12 15V3M7.5 7.5 12 3l4.5 4.5"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>공유</button>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+(function(){
+  var URL_CARD='https://gumivision.github.io/kimyunkyung/';
+  var toast=document.getElementById('toast'),tm;
+  function show(m){toast.textContent=m;toast.classList.add('on');clearTimeout(tm);tm=setTimeout(function(){toast.classList.remove('on')},1800)}
+  function copy(text,msg){
+    function fb(){var ta=document.createElement('textarea');ta.value=text;ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';
+      document.body.appendChild(ta);ta.select();var ok=false;try{ok=document.execCommand('copy')}catch(e){}document.body.removeChild(ta);show(ok?msg:'길게 눌러 직접 복사해 주세요')}
+    try{navigator.clipboard?navigator.clipboard.writeText(text).then(function(){show(msg)},fb):fb()}catch(e){fb()}
+  }
+  document.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener('click',function(){copy(b.dataset.copy,b.dataset.msg||'복사했습니다')})});
+  document.getElementById('share').addEventListener('click',function(){
+    var data={title:'김윤경 전도사 · 꿈꾸는전도사',text:'김윤경 전도사님의 디지털 명함입니다.',url:URL_CARD};
+    if(navigator.share){navigator.share(data).catch(function(){})}else{copy(URL_CARD,'명함 주소를 복사했습니다')}
+  });
+  var rail=document.getElementById('rail');
+  function step(d){var c=rail.querySelector('.vid');rail.scrollBy({left:d*(c?c.offsetWidth+12:280),behavior:'smooth'})}
+  document.getElementById('prev').addEventListener('click',function(){step(-1)});
+  document.getElementById('next').addEventListener('click',function(){step(1)});
+  rail.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
+  try{new QRCode(document.getElementById('qrcode'),{text:URL_CARD,width:192,height:192,colorDark:'#3a2530',colorLight:'#ffffff',correctLevel:QRCode.CorrectLevel.M})}
+  catch(e){document.getElementById('qrcode').textContent='QR'}
+})();
+</script>
+</body>
+</html>
