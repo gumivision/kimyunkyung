@@ -54,7 +54,7 @@ button{font:inherit;color:inherit}
 /* ── 히어로 ── */
 .hero{position:relative;background:var(--deep);color:#fff}
 .hero-photo{position:relative;aspect-ratio:440/380;overflow:hidden}
-.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 35%}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
 .hero-photo::after{content:"";position:absolute;inset:0;
   background:linear-gradient(180deg,rgba(58,37,48,0) 30%,rgba(58,37,48,.6) 64%,var(--deep) 100%)}
 .badge{position:absolute;top:calc(16px + env(safe-area-inset-top,0px));left:16px;z-index:2;display:inline-flex;align-items:center;gap:8px;
@@ -136,7 +136,12 @@ button.item:hover{background:var(--soft)}
 .more{display:flex;align-items:center;justify-content:center;gap:6px;margin-top:12px;height:44px;border-radius:12px;border:1px solid var(--line);font-size:14px;font-weight:600}
 
 /* 교회 */
-.church{padding:16px 18px;border-radius:18px;background:var(--soft)}
+.church{border-radius:20px;overflow:hidden;background:var(--soft)}
+.church figure{margin:0}
+.church figure img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.church .in{padding:16px 18px}
+.church .with{margin:0 0 12px;font-size:14.5px;line-height:1.7;color:#4a3d42}
+.church .with b{display:inline;font-size:inherit;color:var(--deep)}
 .church b{display:block;font-size:15.5px}
 .church span{display:block;font-size:13px;color:var(--muted)}
 .church .btns{display:flex;gap:8px;margin-top:14px}
@@ -175,7 +180,7 @@ footer{margin-top:40px;text-align:center;font-size:12px;color:#a8999e}
 <div class="card">
   <header class="hero">
     <div class="hero-photo">
-      <img src="images/hero.jpg" alt="김윤경 시집 『나 안아주기 연습』과 『평범한 하루가 주는 선물』" fetchpriority="high">
+      <img src="images/hero.jpg" alt="책장 앞 의자에 앉아 미소 짓는 김윤경 전도사" fetchpriority="high">
     </div>
     <a class="badge" href="https://www.youtube.com/@꿈꾸는전도사" target="_blank" rel="noopener"><i></i>유튜브 · 꿈꾸는전도사</a>
     <div class="ident">
@@ -266,11 +271,15 @@ footer{margin-top:40px;text-align:center;font-size:12px;color:#a8999e}
     <section aria-labelledby="h-church">
       <div class="h"><h2 id="h-church">섬기는 교회</h2><small>CHURCH</small></div>
       <div class="church">
+        <figure><img src="images/together.jpg" alt="책장 앞 탁자에 나란히 앉아 미소 짓는 김윤경 전도사와 김규희 목사" loading="lazy"></figure>
+        <div class="in">
+        <p class="with"><a href="https://gumivision.github.io/kimgyuhee/" target="_blank" rel="noopener"><b style="text-decoration:underline;text-underline-offset:3px">김규희 담임목사</b></a>와 함께 구미 꿈이 있는 교회를 섬기고 있습니다. 예배와 말씀, 성도들의 삶을 함께 돌보며 작은 교회의 큰 꿈을 일구어 갑니다.</p>
         <b>구미 꿈이 있는 교회</b>
         <span>경북 구미시 금오대로12길 25, 2층 · 주일예배 11:00</span>
         <div class="btns">
           <a class="pill dark" href="https://map.naver.com/v5/search/%EA%B2%BD%EC%83%81%EB%B6%81%EB%8F%84%20%EA%B5%AC%EB%AF%B8%EC%8B%9C%20%EA%B8%88%EC%98%A4%EB%8C%80%EB%A1%9C12%EA%B8%B8%2025" target="_blank" rel="noopener">네이버 지도</a>
           <a class="pill" href="https://gumivision.github.io/gumidreamchurch/" target="_blank" rel="noopener">교회 홈페이지</a>
+        </div>
         </div>
       </div>
     </section>
