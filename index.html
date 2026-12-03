@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>김윤경 전도사 · 꿈꾸는전도사</title>
-<meta name="description" content="구미 꿈이 있는 교회 김윤경 전도사 · 유튜브 꿈꾸는전도사 · 시집 『나 안아주기 연습』『평범한 하루가 주는 선물』">
+<meta name="description" content="구미 꿈이 있는 교회 김윤경 전도사 · 웃음치료 강사 · 시인 · 유튜브 꿈꾸는전도사">
 <meta name="theme-color" content="#3a2530">
 <meta property="og:type" content="website">
 <meta property="og:title" content="김윤경 전도사 · 꿈꾸는전도사">
-<meta property="og:description" content="꿈으로 말씀하시는 하나님의 마음을 나눕니다 · 시인">
+<meta property="og:description" content="성실하고 연결 잘하는 김윤경입니다 · 웃음치료 강사 · 시인">
 <meta property="og:url" content="https://gumivision.github.io/kimyunkyung/">
 <meta property="og:image" content="https://gumivision.github.io/kimyunkyung/images/profile.jpg">
 <meta property="og:image:width" content="360">
@@ -136,13 +136,44 @@ button.item:hover{background:var(--soft)}
 .more{display:flex;align-items:center;justify-content:center;gap:6px;margin-top:12px;height:44px;border-radius:12px;border:1px solid var(--line);font-size:14px;font-weight:600}
 
 /* 교회 */
-.church{border-radius:20px;overflow:hidden;background:var(--soft)}
-.church figure{margin:0}
-.church figure img{width:100%;aspect-ratio:16/10;object-fit:cover}
-.church .in{padding:16px 18px}
+.church{padding:16px 18px;border-radius:18px;background:var(--soft)}
 .church .with{margin:0 0 12px;font-size:14.5px;line-height:1.7;color:#4a3d42}
-.church .with b{display:inline;font-size:inherit;color:var(--deep)}
+.church .with a{font-weight:700;color:var(--deep);text-decoration:underline;text-underline-offset:3px}
 .church b{display:block;font-size:15.5px}
+
+/* 인사 사진 */
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:16px}
+.duo img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:16px;background:var(--soft)}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:16px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.facts div{padding:14px 4px;text-align:center}
+.facts div+div{border-left:1px solid var(--line)}
+.facts b{display:block;font-family:var(--serif);font-size:19px;color:var(--deep);line-height:1.3}
+.facts span{font-size:12px;color:var(--muted)}
+
+/* 방송 영상 */
+.clips{display:grid;gap:10px}
+.clip{border-radius:16px;overflow:hidden;background:#1f1418}
+.clip video{display:block;width:100%;height:auto;background:#1f1418}
+.clip.tall{max-width:300px;margin:0 auto;width:72%}
+.clipcap{font-size:13px;color:var(--muted);text-align:center;margin:2px 0 0}
+
+/* 목록 (경력·방송) */
+.tl{list-style:none;margin:0;padding:0;border-left:2px solid var(--line);margin-left:6px}
+.tl li{position:relative;padding:0 0 12px 18px;font-size:15px;line-height:1.5}
+.tl li:last-child{padding-bottom:0}
+.tl li::before{content:"";position:absolute;left:-6px;top:7px;width:10px;height:10px;border-radius:50%;background:var(--paper);border:2px solid var(--rose)}
+.tl li small{display:block;font-size:12.5px;color:var(--muted)}
+.sub{margin:22px 0 10px;font-size:14px;font-weight:700;color:var(--deep-2)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;font-weight:600;padding:6px 11px;border-radius:999px;background:var(--soft);color:var(--deep-2);border:1px solid var(--line)}
+.chips span.hl{background:var(--deep);color:#fff;border-color:var(--deep)}
+details.more-list{margin-top:12px;border:1px solid var(--line);border-radius:14px;padding:0 14px}
+details.more-list summary{cursor:pointer;list-style:none;padding:12px 0;font-size:14px;font-weight:600;display:flex;justify-content:space-between}
+details.more-list summary::-webkit-details-marker{display:none}
+details.more-list summary::after{content:"펼치기 ›";color:var(--rose);font-weight:600}
+details.more-list[open] summary::after{content:"접기"}
+details.more-list p{margin:0 0 14px;font-size:13.5px;line-height:1.8;color:#4a3d42}
+.invite{display:flex;align-items:center;justify-content:center;gap:6px;margin-top:14px;height:48px;border-radius:14px;background:var(--rose);color:#fff;font-size:15px;font-weight:700}
 .church span{display:block;font-size:13px;color:var(--muted)}
 .church .btns{display:flex;gap:8px;margin-top:14px}
 .pill{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:6px;height:42px;border-radius:12px;font-size:14px;font-weight:600;border:1px solid var(--line);background:var(--paper);cursor:pointer}
@@ -184,25 +215,33 @@ footer{margin-top:40px;text-align:center;font-size:12px;color:#a8999e}
     </div>
     <a class="badge" href="https://www.youtube.com/@꿈꾸는전도사" target="_blank" rel="noopener"><i></i>유튜브 · 꿈꾸는전도사</a>
     <div class="ident">
-      <div class="role">구미 꿈이 있는 교회 · 전도사 · 시인</div>
+      <div class="role">전도사 · 웃음치료 강사 · 시인</div>
       <h1 class="name">김윤경<span>전도사</span></h1>
-      <p class="tagline">꿈으로 말씀하시는 하나님의 마음을 나누며,<br>시집 <b>『나 안아주기 연습』</b> <b>『평범한 하루가 주는 선물』</b>을 썼습니다.</p>
+      <p class="tagline"><b>성실</b>하고 <b>연결</b> 잘하는 김윤경입니다.<br>웃음으로 마음을 열고, 말씀으로 소망을 나눕니다.</p>
     </div>
     <nav class="actions" aria-label="바로 연결">
       <a class="act" href="tel:01022788610"><span class="ic"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span>전화</a>
       <a class="act" href="sms:01022788610"><span class="ic"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/></svg></span>문자</a>
       <a class="act" href="https://www.youtube.com/@꿈꾸는전도사" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="m10 9.5 4.5 2.5-4.5 2.5z"/></svg></span>유튜브</a>
-      <a class="act" href="#books"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 21H20"/></svg></span>시집</a>
+      <a class="act" href="#career"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.5a4.5 4.5 0 0 0 7 0"/><path d="M9 9.5h.01M15 9.5h.01"/></svg></span>강의·경력</a>
     </nav>
   </header>
 
   <main class="body">
     <section aria-labelledby="h-about">
       <div class="h"><h2 id="h-about">인사드립니다</h2><small>ABOUT</small></div>
-      <p class="lead">구미 꿈이 있는 교회(통합측 장로교회)에서 사역하는 전도사입니다. 어릴 때부터 하나님께서 꿈을 통해 많은 것을 보여 주시고 인도해 주셨습니다.</p>
-      <p class="lead">그 은혜를 나누려고 유튜브 ‘꿈꾸는전도사’를 시작했습니다. 제가 받은 꿈 이야기와 함께, 여러분이 꾸신 꿈도 말씀 안에서 따뜻하고 조심스럽게 함께 풀어 갑니다.</p>
-      <blockquote class="quote">말세에 내가 내 영을 모든 육체에 부어 주리니 … 너희의 늙은이들은 꿈을 꾸리라<cite>사도행전 2:17</cite></blockquote>
-      <div class="tags"><span>기독교 꿈 해석</span><span>구독자 꿈 사연</span><span>시인</span><span>영상 편집</span></div>
+      <div class="duo">
+        <img src="images/me1.jpg" alt="흰 티셔츠에 안경을 쓰고 환하게 웃는 김윤경 전도사" loading="lazy">
+        <img src="images/me2.jpg" alt="체크 블라우스를 입고 미소 짓는 김윤경 전도사" loading="lazy">
+      </div>
+      <p class="lead">구미 꿈이 있는 교회(통합측 장로교회)에서 사역하는 전도사입니다. 오랫동안 웃음치료 강사로 병원과 복지관, 기업과 교회를 찾아가 웃음으로 지친 마음을 열어 왔습니다.</p>
+      <p class="lead">어릴 때부터 하나님께서 꿈을 통해 많은 것을 보여 주셨고, 그 은혜를 나누려고 유튜브 ‘꿈꾸는전도사’를 시작했습니다. 일상의 생각은 시로 기록해 두 권의 시집을 펴냈습니다.</p>
+      <blockquote class="quote">마음의 즐거움은 양약이라도 심령의 근심은 뼈를 마르게 하느니라<cite>잠언 17:22</cite></blockquote>
+      <div class="facts">
+        <div><b>1급</b><span>웃음치료사</span></div>
+        <div><b>40여 곳</b><span>강의·봉사처</span></div>
+        <div><b>2권</b><span>시집</span></div>
+      </div>
     </section>
 
     <section aria-labelledby="h-contact">
@@ -227,6 +266,52 @@ footer{margin-top:40px;text-align:center;font-size:12px;color:#a8999e}
         <a href="https://gumivision.github.io/kimgyuhee/" target="_blank" rel="noopener">
           <span class="ic tl"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="9" cy="11" r="2.2"/><path d="M5.8 16.5a3.5 3.5 0 0 1 6.4 0M14.5 10h4M14.5 13.5h3"/></svg></span>목사님 명함</a>
       </nav>
+    </section>
+
+    <section aria-labelledby="h-media">
+      <div class="h"><h2 id="h-media">방송 출연</h2><small>ON AIR</small></div>
+      <div class="clips">
+        <div class="clip"><video src="images/febc1.mp4" poster="images/febc1.jpg" controls playsinline preload="none" aria-label="극동방송 스튜디오 출연 영상"></video></div>
+        <div class="clip tall"><video src="images/febc2.mp4" poster="images/febc2.jpg" controls playsinline preload="none" aria-label="극동방송 스튜디오 출연 영상 (세로)"></video></div>
+        <p class="clipcap">극동방송(FEBC) FM 105.9 스튜디오에서</p>
+      </div>
+      <p class="sub">방송·미디어</p>
+      <ul class="tl">
+        <li>극동방송(FEBC) 라디오 출연</li>
+        <li>MBC TV 「이재용의 기분좋은 날」<small>2006. 5</small></li>
+        <li>KBS2 TV 「아침만들기」<small>2006. 6</small></li>
+        <li>CBS TV<small>2006. 5</small></li>
+        <li>동아TV 다큐멘터리 · 부산방송 · 케이블 TV 등</li>
+        <li>중앙일보 ‘정보 활용 잘하는 20대 여성’ 대표 선정</li>
+      </ul>
+    </section>
+
+    <section id="career" aria-labelledby="h-career">
+      <div class="h"><h2 id="h-career">경력</h2><small>CAREER</small></div>
+      <ul class="tl">
+        <li>한국상담연구원 웃음치료 교수</li>
+        <li>서울중앙노인대학 교수</li>
+        <li>한국웃음개발원 수석강사 역임</li>
+        <li>김형준웃음치료센터 강사 역임</li>
+        <li>펀앤조이 교육실장</li>
+        <li>광림비전랜드 체험학습 팀장</li>
+        <li>한나산후조리원 상담실장</li>
+        <li>사회복지사 · 요양보호사 특강</li>
+        <li>해외(필리핀 · 인도 · 중국) 다년간 봉사활동</li>
+      </ul>
+      <p class="sub">자격</p>
+      <div class="chips">
+        <span class="hl">웃음치료사 1급</span><span class="hl">실버레크리에이션 1급</span><span>사회복지사</span><span>요양보호사</span><span>보육교사</span><span>장애인 활동지원사</span><span>발관리사</span><span>스포츠트레이너</span>
+      </div>
+      <p class="sub">주요 강의처</p>
+      <div class="chips">
+        <span>롯데호텔</span><span>LG화장품</span><span>세브란스 어린이병원</span><span>서울보훈병원 (10회)</span><span>용인시청</span><span>사랑의교회</span><span>동부화재</span><span>장신대 대학원</span><span>마로니에공원 시민 웃음특강</span>
+      </div>
+      <details class="more-list">
+        <summary>강의·봉사처 전체 보기</summary>
+        <p>롯데호텔, LG화장품, 세브란스 어린이병원, 서울보훈병원(10회), 용인시청, 한국상담연구원, 성남종합병원, 사랑의교회, 강남노인복지관, 송파잠실종합사회복지관(6회), 송파잠실문화센터, 서울 송곡여자중학교, 인천시 남동구 노인복지회관, 용인시 샤인빌 너싱홈, 과천종합사회복지관, 의정부노인종합복지관, 서울중앙침례교회, 서울시민을 위한 웃음특강(대학로 마로니에공원), 서울예일어린이집, 서울중앙노인대학, 일산 정드림노인병원, 파주시 진인선원, 동작실버센터, 청운노인복지센터, 참사랑 산후조리원, 한빛사랑회(소아암가족모임), 희귀암·우울증 환자 웃음치료(10회), 중추신경마비 환자 및 대장암 환자 1:1 웃음치료, 외국인(필리핀·인도) 대상 웃음치료, 군포 노인복지관, 서울 관리소장 대상, 신천교회 노인대학, 동부화재 승진대상자, 장신대 대학원 실버 지도자 대상, 산업인력관리공단 과장승진자 대상, 충남 서천읍 주민자치위원회, 서울 신당동 유락종합복지관, 충북 제천 노인복지관 우울증 대상, 펀앤조이 웃음치료교실 운영, 호평동 주민자치센터 3개월 과정, 노인복지관·실버타운·요양원·장애인시설 등에서 다년간 봉사활동 중</p>
+      </details>
+      <a class="invite" href="sms:01022788610?body=%EC%9B%83%EC%9D%8C%EC%B9%98%EB%A3%8C%20%EA%B0%95%EC%9D%98%20%EB%AC%B8%EC%9D%98%EB%93%9C%EB%A6%BD%EB%8B%88%EB%8B%A4.%20(%EA%B8%B0%EA%B4%80%EB%AA%85%2F%ED%9D%AC%EB%A7%9D%20%EC%9D%BC%EC%8B%9C%2F%EB%8C%80%EC%83%81%C2%B7%EC%9D%B8%EC%9B%90)">웃음치료 강의 문의하기</a>
     </section>
 
     <section id="books" aria-labelledby="h-book">
@@ -271,15 +356,12 @@ footer{margin-top:40px;text-align:center;font-size:12px;color:#a8999e}
     <section aria-labelledby="h-church">
       <div class="h"><h2 id="h-church">섬기는 교회</h2><small>CHURCH</small></div>
       <div class="church">
-        <figure><img src="images/together.jpg" alt="책장 앞 탁자에 나란히 앉아 미소 짓는 김윤경 전도사와 김규희 목사" loading="lazy"></figure>
-        <div class="in">
-        <p class="with"><a href="https://gumivision.github.io/kimgyuhee/" target="_blank" rel="noopener"><b style="text-decoration:underline;text-underline-offset:3px">김규희 담임목사</b></a>와 함께 구미 꿈이 있는 교회를 섬기고 있습니다. 예배와 말씀, 성도들의 삶을 함께 돌보며 작은 교회의 큰 꿈을 일구어 갑니다.</p>
+        <p class="with"><a href="https://gumivision.github.io/kimgyuhee/" target="_blank" rel="noopener">김규희 담임목사</a>와 함께 구미 꿈이 있는 교회를 섬기고 있습니다.</p>
         <b>구미 꿈이 있는 교회</b>
         <span>경북 구미시 금오대로12길 25, 2층 · 주일예배 11:00</span>
         <div class="btns">
           <a class="pill dark" href="https://map.naver.com/v5/search/%EA%B2%BD%EC%83%81%EB%B6%81%EB%8F%84%20%EA%B5%AC%EB%AF%B8%EC%8B%9C%20%EA%B8%88%EC%98%A4%EB%8C%80%EB%A1%9C12%EA%B8%B8%2025" target="_blank" rel="noopener">네이버 지도</a>
           <a class="pill" href="https://gumivision.github.io/gumidreamchurch/" target="_blank" rel="noopener">교회 홈페이지</a>
-        </div>
         </div>
       </div>
     </section>
